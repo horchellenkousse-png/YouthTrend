@@ -7,7 +7,7 @@
 A bilingual (EN/FR) campus-first content & gist platform for Cameroonian university students —  
 monorepo powering the web app, REST API, and Flutter mobile client.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)s
 [![Status](https://img.shields.io/badge/Status-In%20Development-blue)]()
 [![Made in Cameroon](https://img.shields.io/badge/Made%20in-Cameroon%20🇨🇲-009A44)]()
 [![Node.js](https://img.shields.io/badge/Node.js-20+-339933?logo=node.js&logoColor=white)]()
@@ -344,5 +344,5 @@ Built with 💚 by **KANJO ELKAMIRA NDI (ALCHEMY CODES)**
 [GitHub](https://github.com/Kanjo-Elkamira-Ndi) · [LinkedIn](https://www.linkedin.com/in/kanjo-elkamira-ndi-a767b7229)
 
 *Where Campus Gist Lives 🇨🇲*
-
+ghghfhjfhfhjf
 </div>
